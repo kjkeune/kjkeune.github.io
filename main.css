@@ -166,3 +166,48 @@ span.highlight {
 .paper-row:hover > .teaser-column > .one > .two {
   opacity: 1;
 }
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border: 1px solid #d5dde6;
+  border-radius: 999px;
+  color: #1772d0;
+  font-size: 13px;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.social-links a:focus,
+.social-links a:hover {
+  background-color: #1772d0;
+  border-color: #1772d0;
+  color: #fff;
+}
+
+.social-links svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
+/* keep the footer at the bottom of the window on short pages */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.page-footer {
+  margin-top: auto;
+}
