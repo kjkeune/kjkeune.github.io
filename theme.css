@@ -1,0 +1,43 @@
+/* light/dark toggle in the top right corner (button created by theme.js) */
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid #d5dde6;
+  border-radius: 50%;
+  background: #fff;
+  color: #1772d0;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.theme-toggle:hover {
+  border-color: #1772d0;
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+[data-theme="dark"] .theme-toggle {
+  border-color: #353c46;
+  background: #1d2025;
+  color: #f2c14e;
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  border-color: #f2c14e;
+}

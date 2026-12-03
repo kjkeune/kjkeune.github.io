@@ -98,8 +98,10 @@ h2 {
 
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 700;
+  display: inline-block;
+  margin-bottom: 6px;
 }
 
 .name {
@@ -110,6 +112,7 @@ h2 {
 }
 
 .one {
+  display: block;
   width: 160px;
   height: 160px;
   position: relative;
@@ -135,6 +138,12 @@ span.highlight {
   padding: 8px;
   width: 80%;
   vertical-align:middle;
+}
+
+/* no trailing gap below the description, so the text centers on the teaser */
+.data-column p:last-child {
+  margin-top: 8px;
+  margin-bottom: 0;
 }
 
 .paper-row > .teaser-column > .one > .two {
@@ -210,4 +219,34 @@ body {
 
 .page-footer {
   margin-top: auto;
+}
+
+/* dark theme (toggled by theme.js) */
+[data-theme="dark"] body {
+  background-color: #16181c;
+  color: #d6dae0;
+}
+
+[data-theme="dark"] a {
+  color: #5aa2f0;
+}
+
+[data-theme="dark"] a:focus,
+[data-theme="dark"] a:hover {
+  color: #f09228;
+}
+
+[data-theme="dark"] span.highlight {
+  background-color: #3d3a1c;
+}
+
+[data-theme="dark"] .social-links a {
+  border-color: #353c46;
+}
+
+[data-theme="dark"] .social-links a:focus,
+[data-theme="dark"] .social-links a:hover {
+  background-color: #1772d0;
+  border-color: #1772d0;
+  color: #fff;
 }
